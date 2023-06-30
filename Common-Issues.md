@@ -1,4 +1,4 @@
 # Version 23.0.6
-|Problem|Workaround|
+|Issue|Workaround|
 |--|--|
-|While editing your program the underline associated with an error may occasionally appear out of sync with your code. <br><img width="568" alt="image" src="https://github.com/OpenLiberty/liberty-tools-intellij/assets/24705144/25c45edc-3010-437c-bb8d-d09c26844d2e">| If this becomes a problem simply click on a different window and return and the diagnostics should be refreshed.|
+|You might understand the Start action in the Liberty dashboard to start Liberty dev mode without any parameters and the Start… action to bring up the launch configuration editor and allow you to add additional parameters. If you do edit the run configuration, then the next time you start Liberty dev mode using the Start action you will notice that the parameters added to the run configuration will be used.|The Start action actually just starts Liberty using whatever parameters are specified in the currently selected run configuration. The Start… action is a shortcut to edit the configuration before launching. If you wish to start Liberty without any parameters, you will need to edit the current run configuration or create a new configuration to suit your needs.|
