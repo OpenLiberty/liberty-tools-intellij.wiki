@@ -1,4 +1,4 @@
-# Version 23.0.6
+# Version 23.0.12 and older
 |Issue|Workaround|
 |--|--|
 |You might understand the Start action in the Liberty dashboard to start Liberty dev mode without any parameters and the Start… action to bring up the launch configuration editor and allow you to add additional parameters. If you do edit the run configuration, then the next time you start Liberty dev mode using the Start action you will notice that the parameters added to the run configuration will be used.|The Start action actually just starts Liberty using whatever parameters are specified in the currently selected run configuration. The Start… action is a shortcut to edit the configuration before launching. If you wish to start Liberty without any parameters, you will need to edit the current run configuration or create a new configuration to suit your needs.|
