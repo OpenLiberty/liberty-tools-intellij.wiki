@@ -1,4 +1,5 @@
-# Version 23.0.12 and older
+# Version 24.0.3 and older
 |Issue|Workaround|
 |--|--|
 |You want to use the  **Start** action in the Liberty dashboard to start Liberty dev mode without any parameters after you previously used the **Start…** action to bring up the launch configuration editor and add additional parameters. However, if you previously edited the run configuration, the next time you start Liberty dev mode using the **Start** action, the same parameters are added to the run configuration.|The **Start** action actually just starts Liberty using whatever parameters are specified in the currently selected run configuration. The **Start…** action is a shortcut to edit the configuration before launching. To start Liberty without any parameters after you have previously added parameters, you must either edit the current run configuration or create a new configuration.|
+|When starting Liberty in a container, it may fail with the message “\<Container\> : Error response from daemon: unable to find user <number> : no matching entries in passwd file.”|If this occurs, please use the latest version of the `liberty-maven-plugin` or `liberty-gradle-plugin` in `pom.xml` or `build.gradle`.|
