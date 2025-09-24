@@ -1,4 +1,4 @@
-# Version 25.0.5 and older
+# Version 25.0.9 and older
 |Issue|Workaround|
 |--|--|
 |When you start Liberty in a container, it might fail with the message “\<Container\> : Error response from daemon: unable to find user <number> : no matching entries in passwd file.”|Use the latest version of the [`liberty-maven-plugin`](https://github.com/OpenLiberty/ci.maven/releases/latest) or [`liberty-gradle-plugin`](https://github.com/OpenLiberty/ci.gradle/releases/latest) in the `pom.xml` or `build.gradle` file.|
