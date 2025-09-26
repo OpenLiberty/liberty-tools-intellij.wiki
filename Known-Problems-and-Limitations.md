@@ -6,6 +6,10 @@
 |You might observe slow performance when editing your server.xml file when invoking completion or hover. It is possible you may receive a "No documentation found" message on hover. If observed, please report your experience on this GitHub issue: [#687](https://github.com/OpenLiberty/liberty-tools-intellij/issues/687).|No workaround available.|
 |`rest_get` and `mpirc` completion options may appear when you trigger completion (`ctrl/cmd + space`) in a Java file outside of a class, where they are not applicable.|You can ignore these suggestions when the cursor is not inside a class.|
 |Diagnostics or quick fixes for Jakarta EE or MicroProfile might not be published when a file is opened and diagnostics or quick fixes should be provided. If observed, please report your experience on this GitHub issue: [#648](https://github.com/OpenLiberty/liberty-tools-intellij/issues/648)|You can try editing the file to see if diagnostics and quick fixes appear. You can also try closing and reopening the file.|
+# Version 25.0.8
+|Problem/Limitation|Workaround|
+|--|--|
+|<p>While running the **Liberty Start** action in IntelliJ IDEA **2024.3.x** and **2024.2.x** , you may see the exception **java.lang.Throwable: Failed to set TerminalEngine to CLASSIC via reflection: org.jetbrains.plugins.terminal.TerminalEngine**.</p>|<p>You can safely ignore this exception and continue using Liberty Tools normally.</p>|
 # Version 25.0.5 and older
 |Problem/Limitation|Workaround|
 |--|--|
