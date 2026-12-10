@@ -1,4 +1,4 @@
-# Version 25.0.12 and older
+# Version 26.0.8 and older
 |Problem/Limitation|Workaround|
 |--|--|
 |Multi-module projects are not explicitly supported. The following link is for one known issue, but other undiscovered problems might exist: [#555](https://github.com/OpenLiberty/liberty-tools-intellij/issues/555)|<p>You can try to work with multi-module projects, but there is no guaranteed support. Please open any newly discovered issues here:  https://github.com/OpenLiberty/liberty-tools-intellij/issues.</p><p>One helpful workaround to run a multi-module project with some support is to use the **Liberty Start...** action and specify the following parameters: `-f <path-to-aggregator-pom.xml> -am -pl <name-of-module-with-Liberty-server-configuration-to-use>`</p>|
